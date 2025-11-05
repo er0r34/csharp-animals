@@ -1,0 +1,14 @@
+C:\Users\er0r3\source\repos\CSharpAnimals\obj\Debug\net8.0\CSharpAnimals.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\er0r3\source\repos\CSharpAnimals\obj\Debug\net8.0\CSharpAnimals.AssemblyInfoInputs.cache
+C:\Users\er0r3\source\repos\CSharpAnimals\obj\Debug\net8.0\CSharpAnimals.AssemblyInfo.cs
+C:\Users\er0r3\source\repos\CSharpAnimals\obj\Debug\net8.0\CSharpAnimals.csproj.CoreCompileInputs.cache
+C:\Users\er0r3\source\repos\CSharpAnimals\bin\Debug\net8.0\CSharpAnimals.exe
+C:\Users\er0r3\source\repos\CSharpAnimals\bin\Debug\net8.0\CSharpAnimals.deps.json
+C:\Users\er0r3\source\repos\CSharpAnimals\bin\Debug\net8.0\CSharpAnimals.runtimeconfig.json
+C:\Users\er0r3\source\repos\CSharpAnimals\bin\Debug\net8.0\CSharpAnimals.dll
+C:\Users\er0r3\source\repos\CSharpAnimals\bin\Debug\net8.0\CSharpAnimals.pdb
+C:\Users\er0r3\source\repos\CSharpAnimals\obj\Debug\net8.0\CSharpAnimals.dll
+C:\Users\er0r3\source\repos\CSharpAnimals\obj\Debug\net8.0\refint\CSharpAnimals.dll
+C:\Users\er0r3\source\repos\CSharpAnimals\obj\Debug\net8.0\CSharpAnimals.pdb
+C:\Users\er0r3\source\repos\CSharpAnimals\obj\Debug\net8.0\CSharpAnimals.genruntimeconfig.cache
+C:\Users\er0r3\source\repos\CSharpAnimals\obj\Debug\net8.0\ref\CSharpAnimals.dll
